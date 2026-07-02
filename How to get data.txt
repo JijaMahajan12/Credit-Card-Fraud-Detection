@@ -1,0 +1,22 @@
+Dataset Instructions
+====================
+
+Place the "creditcard.csv" file in this folder before running the project.
+
+Where to download:
+------------------
+The dataset is publicly available on Kaggle:
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+File expected: creditcard.csv
+Expected location: credit_card_fraud_detection/data/creditcard.csv
+
+Dataset Details:
+----------------
+- Total transactions : 284,807
+- Fraud transactions : 492  (~0.17%)
+- Features           : 31 columns
+    - V1 – V28 : PCA-transformed features (anonymised)
+    - Time      : Seconds elapsed between each transaction and the first transaction
+    - Amount    : Transaction amount
+    - Class     : Label  (0 = Genuine, 1 = Fraud)
